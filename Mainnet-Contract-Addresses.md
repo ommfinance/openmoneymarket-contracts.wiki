@@ -17,6 +17,7 @@ OMM contracts
 |stakedLp | cx015c7f8884d43519aa2bcf634140bd7328730cb6|
 |bOMM | cxeaff5a10cb72bf85965b8b4af3e708ab772b7921|
 |rewardWeightController | cxab8087bd0641adb71563ce1734068f760644d417|
+|karmaDAOWallet | cx25e76ddfbabe512e882297a7577ec51bc40c4018|
 
 OToken contracts
 | Contract | Addresses|
