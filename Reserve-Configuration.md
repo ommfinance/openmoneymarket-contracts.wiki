@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|---|
 | liquidityCumulativeIndex|1|1|1|1|1|1||
 | borrowCumulativeIndex|1|1|1|1|1|1||
-| baseLTVasCollateral|0.5|0.5|0.5|0.5|0.25|0.25|In percentage, (0.5 ~ 50%)|
+| baseLTVasCollateral|0.5|0.5|0.5|0.5|0|0|In percentage, (0.5 ~ 50%)|
 | liquidationThreshold|0.65|0.65|0.65|0.65|0.325|0.325|In percentage, (0.65 ~ 65%)|
 | liquidationBonus|0.1|0.1|0.1|0.1|0.1|0.1|In percentage, (0.1 ~ 10%)|
 | borrowThreshold|0.9|0.9|0.9|0.9|0.9|0.9|In percentage, (0.9 ~ 90%)|
