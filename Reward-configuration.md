@@ -32,3 +32,25 @@ Out of 15% for LP Stakers,
 - `0%` to BALN
   - `0%` for depositors
   - `0%` for borrowers
+
+## Emission per second
+|pool|emission per second|
+|---|---|
+|dOMM | 0.0 |
+|oOMM| 0.0 |
+|oBALN| 0.0 |
+|oICX| 0.06266666666666666 |
+|oUSDS| 0.017333333333333333 |
+|obnUSD| 0.0 |
+|dBALN| 0.0 |
+|dbnUSD| 0.06933333333333333 |
+|dUSDS| 0.052 |
+|daoFund| 1.4027777777777777 |
+|OMM/IUSDC| 0.1736111111111111 |
+|OMM/sICX| 0.1736111111111111 |
+|workerToken| 1.0416666666666667 |
+|oIUSDC| 0.034666666666666665 |
+|dIUSDC| 0.034666666666666665 |
+|OMM/USDS| 0.1736111111111111 |
+|dICX| 0.06266666666666666 |
+|bOMM| 0.1736111111111111  |
